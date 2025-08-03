@@ -1,0 +1,14 @@
+.divider {
+  background-color: var(--divider-color, #444);
+  opacity: 0.5;
+}
+
+.divider-horizontal {
+  height: 5px;
+  width: 100%;
+}
+
+.divider-vertical {
+  width: 5px;
+  height: 100vh;
+}
